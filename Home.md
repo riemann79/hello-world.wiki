@@ -73,18 +73,18 @@ valid when j > winLength - 1 and when str[j - 1] != 0. Thus, the expression must
     var str = data.replace(/\n/g, ""),
         winLength = 13,
         max = 0,
-        counter = 0,
+        iterations = 0,
         prod = 1;
 
     for(var i = 0; i < str.length; i++) {
 
         if(str[i] === '0') {
             prod = 1;
-            counter = 0;
+            iterations = 0;
             continue;
         }
 
-        if(counter > winLength - 1) {
+        if(iterations > winLength - 1) {
             prod = prod / parseInt(str[i - winLength]);
         }
 
@@ -94,7 +94,7 @@ valid when j > winLength - 1 and when str[j - 1] != 0. Thus, the expression must
             max = prod;
         }
 
-        counter++;
+        iterations++;
     }
 
  
