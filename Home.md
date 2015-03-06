@@ -30,7 +30,7 @@ A first improvement (in memory usage) can be made by avoiding to extract the "sl
 
         var prod = 1;
 
-        for(**var j = i; j < winLength + i;** j++) {
+        for(var j = i; j < winLength + i; j++) {
 
             prod = prod * parseInt(str[j]);
         }
@@ -52,7 +52,7 @@ A further improvement (in speed) can be made by introducing an early exit in the
 
         for(var j = i; j < winLength + i; j++) {
 
-            **if(str[j] === '0')** {
+            if(str[j] === '0') {
                 break;
             }
 
