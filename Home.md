@@ -68,7 +68,7 @@ Another improvement in speed results from the following iterative formula that e
 
 p_(j) = p_(j - 1) * str[j] / str[j - 1]
 
-valid when j > winLength - 1 and when (j - 1) != 0. Thus, the expression must be reset whenever we encounter a 0.
+valid when j > winLength - 1 and when str[j - 1] != 0. Thus, the expression must be reset whenever we encounter a 0.
 
     var str = data.replace(/\n/g, ""),
         winLength = 13,
