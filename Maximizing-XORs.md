@@ -1,3 +1,6 @@
+Find the maximum number obtained by XORing all pairs of numbers in the range [L, R].
+See https://www.hackerrank.com/challenges/maximizing-xor
+
 The basic approach consists of performing all the XORs and updating the maximum.
 
     function maxXor(l, r) {
