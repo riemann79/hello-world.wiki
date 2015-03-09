@@ -45,3 +45,9 @@ Improvement based on exiting the inner loop when a local maximum has been found.
         
         return max;
     }
+
+Often, an important improvement can be found by performing a numerical analysis on the problem. The intuition that XORs reach a "local maximum" can be formalised by noting that only a certain number of digits can be turned into 1 after a XOR. By comparing the binary representations of L and R, we can find the maximum number n of digits that can be turned into 1 by XORing numbers in [L, R]. From this observation follows that the maximum is 2^n - 1.
+
+    function maxXor(l, r) {
+        return Math.pow(2, Math.ceil(log2(l ^ r))) - 1;
+    }
