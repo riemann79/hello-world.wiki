@@ -1,7 +1,7 @@
-    var grid = [];
-    var nrows = 0;
-    var ncols = 0;
-    var theLargestProduct = 1;
+    var grid = [],
+        nrows = 0,
+        ncols = 0,
+        theLargestProduct = 1;
 
     for(var i = 0; i < nrows; i++) {
         for(var j = 0; j < ncols; j++) {
