@@ -37,4 +37,5 @@
         }
 
         digits.reverse();
+        return digits;
     }
