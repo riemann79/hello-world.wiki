@@ -4,7 +4,7 @@ We can represent the binary tree with an array. The parent and children values a
 
     for(var i = nrows; i > 1; i--) {
         for(var j = 0; j < i - 1; j++) {
-            arr[(i\*(i-1)/2) - 1 - j] += Math.max(arr[i*(i+1)/2 - 1 - j], arr[i\*(i+1)/2 - 2 - j]);
+            arr[(i\*(i-1)/2) - 1 - j] += Math.max(arr[i\*(i+1)/2 - 1 - j], arr[i\*(i+1)/2 - 2 - j]);
         }
     }
 
