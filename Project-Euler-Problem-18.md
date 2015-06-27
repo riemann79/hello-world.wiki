@@ -8,4 +8,4 @@ We can represent the binary tree with an array. The parent and children values a
         }
     }
 
-At the end of the loop, arr[0] contains the maximum sum.
+At the end of the loop, arr[0] holds the maximum sum.
