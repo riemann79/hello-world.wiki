@@ -1,5 +1,7 @@
 An implementation of the Kruskal algorithm in JavaScript, together with the implementation of the Union-Find and Priority queue data structures.
 
+The following code solves the HackerRank's problem reported at https://www.hackerrank.com/challenges/kruskalmstrsub
+
     // Union-Find
     var a = [];
     var sz = [];
