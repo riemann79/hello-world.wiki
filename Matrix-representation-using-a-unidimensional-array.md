@@ -6,7 +6,7 @@ For example, the notation M[i][j] represents the element at row i, column j. A m
 
 However, it's possible to access the elements of the matrix by using a single index idx, thus representing the matrix as a unidimensional array. All we need is some logic to convert the index idx to the couple (i, j) of row and column indices and, vice versa, some logic to go from (i, j) to idx.
 
-It turns out that the logic is simple. Let m,n be the number of rows and columns, respectively.
+It turns out that the logic is simple. Let m,n be the number of rows and columns, respectively. Indices are zero-based.
 
     function getIdx(i, j) {
         return i * n + j;
