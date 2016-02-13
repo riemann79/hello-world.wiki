@@ -14,7 +14,7 @@ It turns out that the logic is simple. Let m,n be the number of rows and columns
 
     function getRowAndCol(idx) {
         return [
-            Math.floor(idx / m),
+            Math.floor(idx / n),
             idx % n
         ];
     }
